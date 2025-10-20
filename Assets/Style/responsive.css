@@ -1,0 +1,228 @@
+@media (max-width: 768px) {
+    #nav{
+        padding: 10px !important;
+    }
+    #nav .menu-btn{
+        background-color: transparent;
+        line-height: 0;
+        padding: 5px;
+        border: 1px solid #353535;
+        color: #353535;
+    }
+    .offcanvas{
+        max-width: 80%;
+    }
+
+    #banner .contains{
+        padding: 30px 10px;
+        text-align: center;
+    }
+    #banner .contains h4{
+        justify-content: center;
+    }
+    #banner .contains h2{
+        font-size: 45px;
+    }
+    #banner .contains p{
+        font-size: 16px;
+    }
+    #banner .btns a:last-child{
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+
+    /* ============ section 2 start ============ */
+    #second-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px 15px;
+    margin: 0 20px;
+    margin-bottom: 40px;
+    background: linear-gradient(45deg, #FFCC00, #FFF5CB);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    }
+    #second-section .container .shape {
+        display: none;
+    }
+    #second-section img {
+        max-width: 80%;
+        transform: rotateY(180deg);
+        display: inline-block;
+        position: relative;
+        top: -10px;
+        margin-bottom: -18px;
+    }
+    #second-section h2 {
+        font-size: 28px;
+        margin-top: 10px;
+        text-align: center;
+    }
+    #second-section p {
+        font-size: 15px;
+        line-height: 170%;
+        text-align: start;
+        margin: 15px 0 10px 0;
+    }
+    #second-section a.btn {
+        padding: 10px 25px;
+        font-size: 14px;
+        display: inline-block;
+        align-self: flex-start;
+        margin-top: 10px;
+    }
+    #second-section .col-lg-6:last-child {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    #second-section .col-lg-6:last-child h2 {
+        align-self: center;
+    }
+
+    /* ============ section 2 start ============ */
+
+    /* ======= Card Section ======= */
+    .custom-row {
+        justify-content: center;
+    }
+    .custom-card {
+        width: 70%;
+        margin: 10px auto;
+    }
+    #card h2 {
+        font-size: 18px;
+    }
+    #card p {
+        font-size: 14px;
+        line-height: 170%;
+        padding: 0 15px;
+    }
+    .card img {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 10px;
+    }
+
+
+    .section-4{
+        padding: 0 !important;
+        margin-top: 30px !important;
+    }
+    .section-4 .up {
+        display: none;
+    }
+    .section-4 .tir {
+        display: none;
+    }
+    .design-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 10px 0 10px;
+        margin: 0 20px;
+        background: linear-gradient(45deg, #FFCC00, #FFF5CB);
+        border-radius: 20px;
+        overflow: hidden;
+        position: relative;
+    }
+    .img-box {
+        order: -1;
+        margin-top: 10px;
+        margin-bottom: -15px;
+    }
+    .design-box h2 {
+        font-size: 26px;
+    }
+    .design-box p {
+        font-size: 14px;
+        line-height: 170%;
+    }
+    .project-btn {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+    .img-box img {
+        margin-bottom: -4px;
+    }
+
+
+    #website {
+        padding: 20px 10px 0 10px;
+    }
+    #website .ditails {
+        text-align: center !important;
+    }
+    #website .help {
+        margin-bottom: 15px;
+        text-align: center !important;
+        font-size: 35px !important;
+    }
+    #website .ditails p {
+        font-size: 15px;
+        text-align: center !important;
+    }
+    #website .count {
+        justify-content: center !important;
+        gap: 40px;
+    }
+    #website .count h4,
+    #website .count span {
+        text-align: center !important;
+    }
+    #website .last-card {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        margin-top: 50px !important;
+    }
+    #website .last-card .small-box {
+        width: 95%;
+        margin-top: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    #website .last-card .img {
+        margin: 0 auto !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    #experience .title::before{
+    top: 0;
+    left: -42px;
+    }
+    #experience .title::after{
+        top: 10px;
+        left: -32px;
+    }
+    #experience .container .row{
+        padding: 0 0 30px 50px;
+    }
+    #experience .title .linebar{
+        display: none;
+    }
+    #experience .container .row{
+        position: relative;
+    }
+    #experience .container .row::before{
+        content: "";
+        height: 100%;
+        border-right: 1px dashed #353535;
+        position: absolute;
+        left: 31px;
+        bottom: 0;
+    }
+
+    
+
+
+}

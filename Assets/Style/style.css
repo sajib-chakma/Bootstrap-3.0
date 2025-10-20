@@ -1,0 +1,1006 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+}
+body{
+    font-family: var(--font-family);
+    background-color: #F5F5F5;
+}
+#nav ul li a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 23px;
+    text-transform: uppercase;
+    position: relative;
+}
+#nav ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #353535;
+    visibility: hidden;
+    opacity: 0;
+}
+#nav ul li a:hover::after{
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+    transition: 0.5s;
+}
+
+
+
+/* ============== Banner Start ============== */
+#banner{
+    padding: 30px 0;
+}
+#banner h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+#banner h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+#banner p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+}
+#banner .btns a:first-child{
+    background-color: #FFD233;
+    padding: 16px 45px;
+    display: inline-flex;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    align-items: center !important;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+}
+#banner .btns a:first-child span, #banner .btns a:last-child span{
+    margin-left: 12px;
+    display: flex;
+}
+#banner .btns a:last-child{
+    background-color: transparent;
+    outline: 1px solid #353535;
+    padding: 16px 20px;
+    display: inline-flex;
+    color: #353535;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-left: 30px;
+    align-items: center !important;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+}
+#banner .btns a:first-child:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 210, 51, 0.4);
+    transition: all 0.3s ease;
+}
+#banner .btns a:last-child:hover {
+    background-color: #FFD233;
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+#banner .btns a {
+    transition: all 0.3s ease;
+}
+#banner img{
+    transition: transform 0.4s ease;
+}
+#banner img:hover {
+    transform: scale(1.05);
+}
+#banner .follow{
+    margin-top: 70px;
+}
+#banner .follow p {
+    display: flex;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 180%;
+    color: #353535;
+}
+#banner .follow .icons {
+    margin-left: 30px;
+    display: flex;
+    gap: 35px;
+}
+#banner .follow .icons span{
+    display: inline-flex;
+    align-items: center;
+}
+/* ============== Banner   End ============== */
+
+
+
+/* ============== Profile 2 Start ============== */
+#second-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background: linear-gradient(45deg, #FFCC00, #FFF5CB);
+}
+#second-section .container .shape {
+    right: 79px;
+    bottom: 0;
+    position: absolute;
+}
+#second-section a.btn {
+    transition: all 0.3s ease;
+}
+#second-section a.btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+/* ============== Profile 2   End ============== */
+
+
+
+ /* ============== Card Start ============== */
+.custom-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.custom-card {
+    width: 350px;
+    height: 367px;
+    border: none;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+#card h2 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    margin-top: 15px;
+}
+
+#card p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 190%;
+    text-align: center;
+    color: #7a7a7a;
+    margin-bottom: 0;
+    padding: 0 20px;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+}
+/* ==============  Card   End ============== */
+
+
+
+/* ============== section-4 Start ============== */
+.section-4 {
+    padding: 0;
+    margin-top: 50px !important;
+    position: relative;
+}
+.section-4 .tir {
+    right: 370px;
+    bottom: 150px;
+    position: absolute;
+}
+.section-4 .up {
+    right: 230px;
+    top: 15px;
+    position: absolute;
+}
+.design-box {
+    background: linear-gradient(to right, #FFCC00, #FFF5CB);
+    border-radius: 20px;
+    padding: 0 40px;
+    overflow: hidden;
+}
+.img-box {
+    padding-bottom: 0;
+    position: relative;
+}
+.img-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: -6px;
+}
+.design-box h2 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 140%;
+    color: #353535;
+    margin-bottom: 20px;
+}
+.design-box p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 30px;
+}
+.project-btn {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #353535;
+    text-decoration: none;
+    padding: 12px 35px;
+    border: 2px solid #353535;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.project-btn:hover {
+    background-color: #353535;
+    color: #fff;
+}
+/* ============== section-4   End ============== */
+
+
+
+/* ============== website Start ============== */
+#website{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+#website .small-box{
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    background: #fff;
+    padding: 17px;
+    border-radius: 20px;
+}
+#website .small-box h5{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 0;
+}
+#website .small-box p{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 0;
+}
+#website .ditails h4{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    text-align: right;
+    color: #353535;
+}
+#website .ditails p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    text-align: right;
+    color: #353535;
+}
+#website .count h4{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 40px;
+    text-align: right;
+    color: #353535;
+}
+#website .count span{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 180%;
+    color: #353535;
+}
+/* ============== website   End ============== */
+
+/* ============== Experience Start ============== */
+#experience h3{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    text-align: right;
+    color: #353535;
+    text-align: center;
+    margin-bottom: 100px;
+    margin-top: 90px;
+}
+#experience h4{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 180%;
+    color: #353535;
+}
+#experience p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 200%;
+    color: #7a7a7a;
+}
+#experience .title{
+    position: relative;
+}
+#experience .title::before{
+    content: "";
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px dashed #353535;
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    right: -40px;
+    z-index: 1;
+}
+#experience .title::after{
+    content: "";
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #F17676;
+    position: absolute;
+    top: 10px;
+    right: -30px;
+    z-index: 3;
+}
+#experience .title .linebar{
+    border-right: 1px dashed #353535;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: -17px;
+}
+#experience .row:nth-child(3n + 1) .title::after{
+    background-color: #52AB70;
+}
+#experience .row:nth-child(3n + 3) .title::after{
+    background-color: #FFD233;
+}
+/* ============== Experience   End ============== */
+
+
+
+
+
+
+
+/* ============== Expert Start ============== */
+#skil{
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+#skil .ditails h4{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+}
+#skil .ditails p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 200%;
+    color: #7a7a7a;
+}
+
+#skil .ditails a span{
+    margin-left: 12px;
+    display: flex;
+}
+#skil .ditails a{
+    background-color: #FFD233;
+    padding: 16px 20px;
+    display: inline-flex;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    align-items: center !important;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+}
+#skil .ditails a:hover {
+    background-color: #FFD233;
+    color: #353535;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+#skil .ditails a span iconify-icon {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+#skil .ditails a:hover span iconify-icon {
+    color: #353535;
+}
+
+#skil .ditails a {
+    transition: all 0.3s ease;
+}
+/* ============== Expert   End ============== */
+
+
+
+
+
+
+/* ============== Expert 2 Start ============== */
+#skil .nav-tabs{
+    border-bottom: none;
+}
+#skil .nav-tabs li button{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    padding: 16px 64px;
+    border-radius: 20px;     
+    display: inline-block;
+}
+#skil .nav-tabs li button.active{
+    border: 1px solid #000;
+}
+#skil .progress{
+    height: 6px;
+    box-flex-group: #d9d9d9;
+}
+#skil .progress .progress-bar{
+    background-color: #f16500;
+}
+#skil .tab-content{
+    margin-top: 51px;
+}
+#skil .progress-heading span:first-child{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 11px;
+}
+#skil .progress-heading span:last-child{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%;
+    text-align: right;
+    color: #f16500;
+}
+
+
+#skil .progress .progress-bar-2{
+    background-color: #03249b;
+}
+#skil .tab-content{
+    margin-top: 51px;
+}
+#skil .progress-heading-2 span:first-child{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 11px;
+}
+#skil .progress-heading-2 span:last-child{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%;
+    text-align: right;
+    color: #03249b;
+}
+
+
+#skil .progress .progress-bar-3{
+    background-color: #700d60;
+}
+#skil .tab-content{
+    margin-top: 51px;
+}
+#skil .progress-heading-3 span:first-child{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 11px;
+}
+#skil .progress-heading-3 span:last-child{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%;
+    text-align: right;
+    color: #700d60;
+}
+
+
+#skil .progress .progress-bar-4{
+    background-color: #234bda;
+}
+#skil .tab-content{
+    margin-top: 51px;
+}
+#skil .progress-heading-4 span:first-child{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 11px;
+}
+#skil .progress-heading-4 span:last-child{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%;
+    text-align: right;
+    color: #234bda;
+}
+
+/* ============== Expert 2   End ============== */
+
+
+
+
+
+
+/* ============== 3 card Start ============== */
+#service {
+    background-color: #FFF7D5; 
+    padding: 70px 0;
+    text-align: center;
+}
+#service h4 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    text-align: center;
+    color: #353535;
+    margin-top: 60px;
+}
+#service p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 180%;
+    text-align: center;
+    color: #7a7a7a;
+    margin: 13px auto 79px auto;
+    max-width: 700px;
+}
+#service .custom-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: nowrap;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: fit-content;
+}
+#service .container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+#service .custom-card,
+#service .card-2 {
+    border: none;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+#service .custom-card {
+    width: 350px;
+    height: 420px;
+    background: #ffffff;
+}
+#service .card-2 {
+    width: 372px;
+    height: 448px;
+    padding-left: 0;
+    top: -15px;
+    z-index: 1;
+    position: relative;
+    background: linear-gradient(135deg, #FFCC00, #FFE476);
+}
+#service .custom-card:hover,
+#service .card-2:hover {
+    transform: translateY(-10px);
+}
+.card-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 30px 20px;
+}
+.card img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+#service h2 {
+    font-weight: 600;
+    font-size: 22px;
+    color: #353535;
+    margin: 10px 0;
+}
+#service .card-2 h2 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+}
+#service .card-2 p {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 180%;
+    text-align: center;
+    color: #7a7a7a;
+}
+/* ============== 3 card   End ============== */
+
+
+
+
+
+
+/* ============== feedback Start ============== */
+#client-feedback {
+    padding: 100px 0;
+}
+.feedback-title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 38px;
+    color: #2b2b2b;
+    text-align: left;
+    margin: 0 66px 13px 66px;
+}
+.feedback-subtitle {
+    font-family: var(--font-family);
+    color: #7a7a7a;
+    font-size: 18px;
+    text-align: left;
+    max-width: 700px;
+    margin: 0 66px 70px 66px;
+    line-height: 1.7;
+}
+.feedback-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.feedback-text {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 200%;
+    color: #7a7a7a;
+}
+.client-name {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 200%;
+    color: #353535;
+}
+.client-position {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 200%;
+    text-align: left;
+    color: #7a7a7a;
+}
+/* ============== feedback   End ============== */
+
+
+
+
+
+
+/* ============== Newsletter Start ============== */
+.newsletter-box {
+    background: linear-gradient(90deg, #FFCC00 0%, #FFF5CB 100%);
+    padding: 60px 40px;
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+.newsletter-title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 200%;
+    color: #353535;
+    margin: 0 0 0 60px;
+}
+.newsletter-subtitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 200%;
+    text-align: left;
+    color: #353535;
+    margin: 10px 0 0 60px;
+}
+.newsletter-desc {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 200%;
+    color: #353535;
+    margin: 0 0 10px 60px;
+}
+.newsletter-form {
+    display: flex;
+    justify-content: flex-end;
+}
+.subscribe-form {
+    width: 100%;
+    max-width: 400px;
+}
+.input-group {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 50px;
+    overflow: hidden;
+    display: flex;
+}
+.newsletter-input {
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    border-radius: 50px 0 0 50px;
+    flex: 1;
+    width: 100%;
+}
+.newsletter-input:focus {
+    outline: none;
+    box-shadow: none;
+}
+.newsletter-btn {
+    background: #FF6565;
+    color: white;
+    border: none;
+    padding: 15px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 0 50px 50px 0;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+.newsletter-btn:hover {
+    background: #353535;
+}
+/* ============== Newsletter   End ============== */
+
+
+
+
+
+
+/* ============== Blog Start ============== */
+.blog-card {
+    background: #F5F5F5;
+    padding: 15px;
+    height: 100%;
+}
+.row .head{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 135%;
+    text-align: right;
+    color: #353535;
+    margin-bottom: 70px;
+}
+.blog-image {
+    width: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.blog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.blog-content {
+    padding: 0 0 0 45px;
+}
+.blog-card .row {
+    gap: 45px;
+}
+.blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.blog-date {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 190%;
+    color: #7a7a7a;
+}
+
+.blog-author {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 190%;
+    color: #353535;
+}
+
+.blog-title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+    display: block;
+    width: 100%; 
+}
+
+.read-more-btn {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 190%;
+    color: #353535;
+    text-decoration: none;
+}
+
+.read-more-btn:hover {
+    color: #764ba2;
+}
+.arrow {
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+.read-more-btn:hover .arrow {
+    transform: translateX(3px);
+}
+
+/* ============== Blog   End ============== */
+
+
+
+
+
+
+/* ============== Footer Start ============== */
+footer {
+  background-color: #3c3c3c;
+  padding: 60px 0;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: #f7c10c;
+}
+
+.footer-text h4 {
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-text p {
+  color: #bcbcbc;
+  font-size: 14px;
+}
+
+.btn-talk {
+  background-color: #f7c10c;
+  color: #000;
+  font-weight: 600;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-talk:hover {
+  background-color: #e6b500;
+  transform: translateY(-3px);
+}
+
+.social-icons i {
+  color: white;
+  font-size: 20px;
+  margin-right: 12px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: #f7c10c;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  color: #f7c10c;
+}
+/* ============== Footer   End ============== */
