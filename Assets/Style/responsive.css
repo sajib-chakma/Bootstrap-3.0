@@ -222,6 +222,340 @@
         bottom: 0;
     }
 
+
+
+
+
+#skil{
+        padding-top: 80px;
+        padding-bottom: 60px;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    
+    #skil .ditails h4{
+        font-size: 32px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    #skil .ditails p{
+        font-size: 16px;
+        line-height: 160%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    #skil .ditails a{
+        font-size: 18px;
+        padding: 14px 18px;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        width: fit-content;
+    }
+    
+    #skil .ditails a span{
+        margin-left: 8px;
+    }
+    #skil .nav-tabs {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        margin-top: 30px;
+    }
+    
+    #skil .nav-tabs li {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    
+    #skil .nav-tabs li button{
+        padding: 12px 30px;
+        font-size: 16px;
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    #skil .tab-content{
+        margin-top: 30px;
+    }
+    
+    .progress-heading,
+    .progress-heading-2,
+    .progress-heading-3,
+    .progress-heading-4 {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 20px;
+    }
+    
+    .progress-heading span:first-child,
+    .progress-heading-2 span:first-child,
+    .progress-heading-3 span:first-child,
+    .progress-heading-4 span:first-child {
+        margin-bottom: 5px;
+    }
+    
+    .progress-heading span:last-child,
+    .progress-heading-2 span:last-child,
+    .progress-heading-3 span:last-child,
+    .progress-heading-4 span:last-child {
+        text-align: left !important;
+        font-size: 16px;
+    }
+    
+    #skil .progress-heading span:first-child,
+    #skil .progress-heading-2 span:first-child,
+    #skil .progress-heading-3 span:first-child,
+    #skil .progress-heading-4 span:first-child {
+        font-size: 16px;
+    }
+  
+  /* ============== 3 Card Mobile ============== */
+  #service {
+    padding: 50px 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  #service h4 {
+    font-size: 32px;
+    margin-top: 30px;
+  }
+  
+  #service p {
+    font-size: 16px;
+    margin: 10px auto 40px auto;
+    padding: 0 20px;
+  }
+  
+  #service .custom-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  #service .custom-card,
+  #service .card-2 {
+    width: 80%;
+    max-width: 350px;
+    height: auto;
+    min-height: 380px;
+  }
+  
+  #service .card-2 {
+    position: static;
+    top: 0;
+    margin: 0 auto;
+  }
+  
+  .card-body {
+    padding: 25px 15px;
+  }
+  
+  #service .card-2 h2 {
+    font-size: 22px;
+  }
+  
+  #service .card-2 p {
+    font-size: 14px;
+  }
+  
+  /* ============== Feedback Mobile ============== */
+  #client-feedback {
+    padding: 60px 0;
+  }
+  
+  .feedback-title {
+    font-size: 28px;
+    text-align: center;
+    margin: 0 20px 10px 20px;
+  }
+  
+  .feedback-subtitle {
+    font-size: 16px;
+    text-align: center;
+    margin: 0 20px 40px 20px;
+  }
+  
+  .feedback-row {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .feedback-text {
+    font-size: 16px;
+    text-align: center;
+  }
+  
+  .client-name,
+  .client-position {
+    text-align: center;
+  }
+  
+  /* ============== Newsletter Mobile ============== */
+    .newsletter-box {
+        padding: 40px 20px;
+        margin: 0 15px;
+        text-align: center;
+    }
+    
+    .newsletter-title {
+        font-size: 28px;
+        text-align: center;
+        margin: 0 0 10px 0;
+        line-height: 140%;
+    }
+    
+    .newsletter-subtitle {
+        font-size: 20px;
+        text-align: center;
+        margin: 10px 0 5px 0;
+        line-height: 140%;
+    }
+    
+    .newsletter-desc {
+        font-size: 16px;
+        text-align: center;
+        margin: 0 0 20px 0;
+        line-height: 140%;
+    }
+    
+    .newsletter-form {
+        justify-content: center;
+    }
+    
+    .subscribe-form {
+        max-width: 100%;
+    }
+    
+    .input-group {
+        flex-direction: row;
+        border-radius: 50px;
+        height: 50px;
+    }
+    
+    .newsletter-input {
+        border-radius: 50px 0 0 50px;
+        text-align: left;
+        padding: 12px 20px;
+        font-size: 14px;
+        height: 100%;
+    }
+    
+    .newsletter-btn {
+        border-radius: 0 50px 50px 0;
+        padding: 5px 10px;
+        font-size: 12px;
+        height: 100%;
+        width: 80px;
+    }
+  /* ============== Blog Mobile ============== */
+  .row .head {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .blog-card {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .blog-card .row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .blog-image {
+    width: 100%;
+    height: 200px;
+  }
+  
+  .blog-content {
+    padding: 0;
+  }
+  
+  .blog-title {
+    font-size: 18px;
+    text-align: center;
+  }
+  
+  .blog-header {
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .read-more-btn {
+    text-align: center;
+    display: block;
+  }
+  
+  /* ============== Footer Mobile ============== */
+  .footer-section {
+    padding: 40px 0;
+    text-align: center;
+  }
+  
+  .brand {
+    font-size: 24px;
+    text-align: center;
+    display: block;
+    margin-bottom: 20px;
+  }
+  
+  .call,
+  .footer-email {
+    margin: 20px 0 !important;
+    text-align: center;
+  }
+  
+  .footer-title {
+    font-size: 28px;
+    margin: 20px 0;
+  }
+  
+  .footer-text {
+    text-align: center;
+    margin: 10px 0;
+  }
+  
+  .footer-link {
+    display: block;
+    margin: 10px 0;
+    font-size: 18px;
+  }
+  
+  .follow {
+    margin-top: 30px;
+  }
+  
+  .follow p {
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .follow .icons {
+    justify-content: center;
+  }
+  
+  .btn-talk {
+    margin: 20px auto;
+    display: block;
+    width: fit-content;
+  }
+  
+  .footer-section .element .circle,
+  .footer-section .element .vector,
+  .footer-section .element .Polygon {
+    display: none;
+  }
+
     
 
 
